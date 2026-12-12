@@ -1,0 +1,25 @@
+{
+    "curriculum": "density_then_aggression",
+    "seed": 2,
+    "total_steps": 98304,
+    "block_steps": 8192,
+    "git_hash": "unavailable",
+    "maps": [
+        "Town03",
+        "Town10HD"
+    ],
+    "stages": [
+        [
+            "D0",
+            "A0"
+        ],
+        [
+            "D2",
+            "A0"
+        ],
+        [
+            "D2",
+            "A3"
+        ]
+    ]
+}
