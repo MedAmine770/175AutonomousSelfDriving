@@ -1,0 +1,75 @@
+project:
+  name: More Cars or Worse Drivers
+simulation:
+  host: localhost
+  port: 2000
+  traffic_manager_port: 8000
+  timeout: 120
+  fixed_delta_seconds: 0.05
+  action_repeat: 2
+  no_rendering: true
+  weather: ClearNoon
+maps:
+  training:
+  - Town03
+  - Town10HD
+  evaluation: Town05
+environment:
+  route_min_m: 150
+  route_max_m: 300
+  min_junctions: 1
+  max_junctions: 3
+  max_episode_seconds: 60
+  stuck_seconds: 20
+  stuck_speed_ms: 0.5
+observation:
+  max_vehicles: 6
+  detection_radius_m: 50
+  max_ttc_seconds: 10
+  max_light_distance_m: 60
+  max_junction_distance_m: 60
+actions:
+- throttle: 0.0
+  brake: 1.0
+- throttle: 0.0
+  brake: 0.4
+- throttle: 0.0
+  brake: 0.0
+- throttle: 0.4
+  brake: 0.0
+- throttle: 0.8
+  brake: 0.0
+reward:
+  progress: 0.2
+  completion: 100.0
+  collision: -100.0
+  red_light: -50.0
+  near_miss: -0.5
+  near_miss_ttc: 1.5
+  overspeed: -0.02
+  idle: -0.1
+  harsh_control: -0.01
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  network:
+  - 256
+  - 256
+  device: cpu
+  cpu_threads: 2
+training:
+  total_steps: 100000
+  seeds:
+  - 0
+  - 1
+  - 2
+  checkpoint_frequency: 10000
+  output_directory: runs

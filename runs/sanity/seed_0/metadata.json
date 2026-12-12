@@ -1,0 +1,25 @@
+{
+    "curriculum": "sanity",
+    "seed": 0,
+    "total_steps": 98304,
+    "block_steps": 8192,
+    "git_hash": "unavailable",
+    "maps": [
+        "Town03",
+        "Town10HD"
+    ],
+    "stages": [
+        [
+            "D0",
+            "A0"
+        ],
+        [
+            "D0",
+            "A0"
+        ],
+        [
+            "D0",
+            "A0"
+        ]
+    ]
+}
