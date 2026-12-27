@@ -129,3 +129,8 @@ Video: https://drive.google.com/file/d/1Iy6wht4goiQFqJAH6hsOf-sjAmWKh_uW/view?us
 - `tests/test_curriculum.py` — Curriculum unit tests.
 - `tests/test_reward.py` — Reward unit tests.
 - `tests/test_ttc.py` — Time-to-collision unit tests.
+
+## Contributions
+
+- **Santhosh Uppu:** environment, reward and metrics code, curriculum training, evaluation pipeline, unit tests
+- **Mohamed Amine Oulahyane:** ran training and evaluation on GPU
