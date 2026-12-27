@@ -2,6 +2,11 @@
 
 Mohamed Amine Oulahyane and Santhosh Uppu.
 
+## Contributions
+
+- **Santhosh Uppu:** environment, reward and metrics code, curriculum training, evaluation pipeline, unit tests
+- **Mohamed Amine Oulahyane:** ran training and evaluation on GPU
+
 ## Run the demonstration
 
 From the extracted `project/` directory, install dependencies once: `python -m pip install -r requirements.txt`. Then run `jupyter notebook project.ipynb` and select Run All, or use `jupyter nbconvert --to notebook --execute --inplace project.ipynb`. Open `project.html` to view saved outputs without installing anything. The executed notebook took 8.93 seconds including kernel startup and export on the packaging environment; dependency installation is excluded. No CARLA server is required.
@@ -129,8 +134,3 @@ Video: https://drive.google.com/file/d/1Iy6wht4goiQFqJAH6hsOf-sjAmWKh_uW/view?us
 - `tests/test_curriculum.py` — Curriculum unit tests.
 - `tests/test_reward.py` — Reward unit tests.
 - `tests/test_ttc.py` — Time-to-collision unit tests.
-
-## Contributions
-
-- **Santhosh Uppu:** environment, reward and metrics code, curriculum training, evaluation pipeline, unit tests
-- **Mohamed Amine Oulahyane:** ran training and evaluation on GPU
